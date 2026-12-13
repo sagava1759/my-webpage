@@ -1,0 +1,18 @@
+body {
+    background-color:lightblue ;
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0%
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
+section {
+    background-color:rgb(117, 126, 133); 
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+
