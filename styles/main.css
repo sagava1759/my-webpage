@@ -1,39 +1,37 @@
 body {
     background-color:lightblue ;
     font-family: Arial, Helvetica, sans-serif;
-    margin:0%
+    margin:1px
 }
 
 header {
-    background-color: navy;
+    background-color:navy;
     color: white;
     text-align: center;
-    margin: 0;
-    padding: 20px;
+    margin: 10px;
+    padding: 10px;
 }
 section {
-    background-color:red; 
+    background-color:beige; 
     margin: 20px;
     padding: 20px;
     border-radius: 10px;
     min-height: 100vh;
 }
 
-.nav-links {
-    display:flex;
-    justify-content: center;
-    gap: 20px;
+.nav-links a{
+    display:grid;
+    justify-content: left;
+    gap: 10px;
     margin-top: 10px;
     text-decoration: none;
     color: white;
-}
-
-.nav-links a {
      text-decoration: none;
     color: white;
     padding:12px;
+    border-radius: 5px;
     border: 2px solid white;
-    transition: background-color 0.3s, color 0.3s;
+    transition: background-color 0.5s, color 0.5s;
 }
 
 .nav-links a:hover {
